@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RKF Kidney Health Foundation — resources, support and research to fight kidney disease.">
+    <title>RKF - Kidney Health Foundation</title>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo="> <!-- placeholder empty favicon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="search-index.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:">±254710242421</a></span>
+                    <span><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:rkfthekidneyhealthfoundation@gmail.com">ronaldkasyoka@gmail.com</a></span>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/the_kidney_healthfoundation/" target="_blank" rel="noopener noreferrer" aria-label="RKF on Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="logo">
+                <div class="logo-icon"><img src="images/WhatsApp%20Image%202025-11-04%20at%2019.10.26_26695b58.jpg" alt="RKF logo" /></div>
+                <h1>RKF Foundation</h1>
+            </div>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+            <nav id="main-nav" role="navigation" aria-label="Main navigation" aria-hidden="true">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="kidneydiseases.html">Kidney Diseases</a></li>
+                    <li class="get-involved">
+                        <a href="getinvolved.html" id="get-involved-toggle" aria-haspopup="true" aria-expanded="false">Get Involved <i class="fas fa-caret-down" aria-hidden="true"></i></a>
+                        <div class="get-involved-panel" id="get-involved-panel" aria-hidden="true">
+                            <ul>
+                                <li><a href="#register"><i class="fas fa-user-plus" aria-hidden="true"></i> Register as a patient</a></li>
+                                <li><a href="#volunteer-events"><i class="fas fa-hands-helping" aria-hidden="true"></i> Volunteer to support events & logistics</a></li>
+                                <li><a href="#sponsor"><i class="fas fa-hand-holding-dollar" aria-hidden="true"></i> Sponsor sessions or resources</a></li>
+                                <li><a href="#share-expertise"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> Share your expertise or mentorship</a></li>
+                                <li><a href="#volunteering"><i class="fas fa-hands" aria-hidden="true"></i> Volunteering</a></li>
+                                <li><a href="#share-story"><i class="fas fa-comment-dots" aria-hidden="true"></i> Share your story</a></li>
+                                <li><a href="#media"><i class="fas fa-bullhorn" aria-hidden="true"></i> Media coverage & storytelling</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                </ul>
+            </nav>
+            <button id="donate-btn" class="donate-btn" aria-label="Donate now" aria-expanded="false">DONATE NOW</button>
+            <div class="donate-panel" id="donate-panel" aria-hidden="true">
+                <div class="donate-header">
+                    <i class="fas fa-hand-holding-heart" aria-hidden="true" style="color:var(--accent-gold); font-size:22px;"></i>
+                    <h4>Support RKF</h4>
+                </div>
+                <div class="donate-number">±254710242421</div>
+                <div class="donate-message">Any donation is appreciated — your support helps provide care, education and life-changing resources to people affected by kidney disease.</div>
+                <div class="donate-icons" aria-hidden="true">
+                    <i class="fas fa-phone" title="Call to donate" aria-hidden="true"></i>
+                    <i class="fas fa-mobile-alt" title="Mobile payment" aria-hidden="true"></i>
+                    <i class="fas fa-money-bill-wave" title="Bank transfer" aria-hidden="true"></i>
+                    <i class="fas fa-heart" title="Support" aria-hidden="true"></i>
+                </div>
+                <div class="donate-actions">
+                    <a href="tel:+254710242421" aria-label="Call to donate">Call</a>
+                    <a href="#" id="donate-share" aria-label="Share donation info">Share</a>
+                </div>
+                <div id="donate-status" class="donate-status" aria-live="polite" role="status" style="display:none"></div>
+            </div>
+            <div class="profile" aria-hidden="false">
+                <button class="profile-button" aria-label="Open user profile">
+                    <img src="images/WhatsApp%20Image%202025-11-04%20at%2019.10.26_26695b58.jpg" alt="Your profile photo" />
+                    
+                </button>
+            </div>
+        </div>
+    </header>
+
+    
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+            <h2 id="hero-title">Educating. Empowering. Embracing Hope for Kidney Health.</h2>
+            <p>Transforming kidney health through advocacy, education, psychosocial support, and community empowerment.</p>
+            
+            <div class="search-container">
+                <form class="search-form" role="search" aria-label="Search RKF">
+                    <label for="site-search" class="visually-hidden">Search site</label>
+                    <input id="site-search" name="q" type="search" class="search-box" placeholder="Search for information about kidney diseases, treatments, and more..." aria-label="Search">
+                    <button type="submit" class="search-btn"><i class="fas fa-search" aria-hidden="true"></i> <span class="sr-only">Search</span></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div id="main" class="container">
+        <h2 class="section-title">How We Help</h2>
+        
+        <div class="features">
+            <div class="feature-card pale-mist-bg">
+                <div class="feature-icon">
+                    <i class="fas fa-stethoscope"></i>
+                </div>
+                <h3>Kidney Diseases</h3>
+                <p>Learn about different kidney conditions, symptoms, diagnosis, and treatment options.</p>
+                <a href="kidneydiseases.html" class="feature-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="feature-card pale-mist-bg">
+                <div class="feature-icon">
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <h3>About Us</h3>
+                <p>Learn about our mission, team, and the work we do to support people living with kidney disease.</p>
+                <a href="aboutus.html" class="feature-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="feature-card pale-mist-bg">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Get Involved</h3>
+                <p>Join our community as a volunteer, advocate, or participant in fundraising events.</p>
+                <a href="#" class="feature-link">Take Action <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        
+        <div class="doctor-patient">
+          <div class="image-placeholder" style="background-image: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDABQODxIPDRQSEBIXFRQdHx4dHRsdHR4dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR3/2wBDAR0XFx0dHR8dHR8dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR3/wAARCAAIAAoDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAb/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCdABmX/9k=);">
+                 <img src="images/doctor-patient.jpg" alt="Doctor and patient discussing kidney health" loading="lazy" srcset="images/doctor-patient-400.jpg 400w, images/doctor-patient-800.jpg 800w, images/doctor-patient.jpg 1200w" sizes="(max-width: 768px) 90vw, 400px">
+          </div>
+            <div class="content">
+                <h3>Comprehensive Kidney Care</h3>
+        <p>RKF - </p>
+        <p> The Kidney Health Foundation is a registered non-profit organization dedicated to transforming kidney health in Kenya and beyond. Inspired by lived experience, we provide psychosocial support, advocacy, education, and empowerment for patients, caregivers, and the wider community.
+</p>
+            
+            </div>
+        </div>
+    </div>
+
+    
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>About us</h3>
+                <ul>
+                    <li><a href="aboutus.html#key-initiatives">Key Initiatives</a></li>
+                    <li><a href="aboutus.html#purpose">Purpose</a></li>
+                    <li><a href="aboutus.html#core-values">Core Values</a></li>
+                    <li><a href="aboutus.html#vision">Vision</a></li>
+                    <li><a href="aboutus.html#impact">Impact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Events</h3>
+                <ul>
+                    <li><a href="events.html#advocacy-awards">Kidney Health Advocacy Awards</a></li>
+                    <li><a href="events.html#hope-workshop">Hope and Heal workshops</a></li>
+                    <li><a href="events.html#pediatric-outreach">Pediatric Renal Unit Donation and Outreach</a></li>
+                    <li><a href="events.html">All events</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Get Involved</h3>
+                <ul>
+                    <li><a href="#">Who Can Get Participate?</a></li>
+                    <li><a href="#">Event highlights</a></li>
+                    <li><a href="#">Who we honor</a></li>
+                    <li><a href="#">How can you get to participate?</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi</li>
+                    <li><i class="fas fa-phone"></i> ±254710242421</li>
+                    <li><i class="fas fa-envelope"></i>  rkfthekidneyhealthfoundation@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 RKF Kidney Health Foundation. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Utility: small helpers for accessibility
+        (function(){
+            // Add visible helpers classes
+            var style = document.createElement('style');
+            style.innerHTML = '.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap;border:0;margin:0;padding:0}.sr-only{position:absolute;left:-9999px}';
+            document.head.appendChild(style);
+
+            // Mobile nav toggle
+            var navToggle = document.querySelector('.nav-toggle');
+            var mainNav = document.getElementById('main-nav');
+            if (navToggle && mainNav) {
+                navToggle.addEventListener('click', function(){
+                    var expanded = this.getAttribute('aria-expanded') === 'true';
+                    this.setAttribute('aria-expanded', String(!expanded));
+                    var newHidden = expanded; // if it was expanded, hide it
+                    mainNav.setAttribute('aria-hidden', String(newHidden));
+                });
+            }
+
+            // Search: prevent default behaviour in this static demo and show friendly message
+                var searchForm = document.querySelector('.search-form');
+                if (searchForm) {
+                    searchForm.addEventListener('submit', function(e){
+                        e.preventDefault();
+                        var q = (document.getElementById('site-search')||{value:''}).value.trim();
+                        if (q) {
+                            siteWideSearch(q);
+                        } else {
+                            showSearchResultsEmpty('Please enter a search term.');
+                        }
+                    });
+                }
+        })();
+
+        // Simple search functionality
+        // Donate button functionality: show floating donate panel with contact
+        (function(){
+            var donateBtn = document.getElementById('donate-btn');
+            var donatePanel = document.getElementById('donate-panel');
+            if (!donateBtn || !donatePanel) return;
+
+            donateBtn.addEventListener('click', function(e){
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+                e.preventDefault();
+                var expanded = this.getAttribute('aria-expanded') === 'true';
+                this.setAttribute('aria-expanded', String(!expanded));
+                donatePanel.setAttribute('aria-hidden', String(expanded));
+            });
+
+            document.addEventListener('click', function(e){
+                if (!donatePanel.contains(e.target) && !donateBtn.contains(e.target)){
+                    donatePanel.setAttribute('aria-hidden','true');
+                    donateBtn.setAttribute('aria-expanded','false');
+                }
+            });
+
+            document.addEventListener('keydown', function(e){
+                if (e.key === 'Escape'){
+                    donatePanel.setAttribute('aria-hidden','true');
+                    donateBtn.setAttribute('aria-expanded','false');
+                }
+            });
+            // Share / copy behavior for donate panel
+            var shareBtn = document.getElementById('donate-share');
+            var donateStatus = document.getElementById('donate-status');
+            function showDonateStatus(msg){
+                if (!donateStatus) return;
+                donateStatus.textContent = msg;
+                donateStatus.style.display = 'block';
+                clearTimeout(donateStatus._hideTimer);
+                donateStatus._hideTimer = setTimeout(function(){ donateStatus.style.display = 'none'; }, 2800);
+            }
+            if (shareBtn){
+                shareBtn.addEventListener('click', function(e){
+                    e.preventDefault();
+                    var phone = '±254710242421';
+                    var shareText = 'Support RKF — donate via phone: ' + phone;
+                    // Try Web Share API first
+                    if (navigator.share){
+                        navigator.share({ title: 'Support RKF', text: shareText }).catch(function(){ /* ignore */ });
+                        return;
+                    }
+                    // Fallback: copy to clipboard if available
+                    if (navigator.clipboard && navigator.clipboard.writeText){
+                        navigator.clipboard.writeText(phone).then(function(){
+                            showDonateStatus('Phone number copied to clipboard');
+                        }).catch(function(){
+                            try { window.prompt('Copy the phone number', phone); } catch(e){ showDonateStatus('Copy this number: ' + phone); }
+                        });
+                        return;
+                    }
+                    // Final fallback: prompt so user can copy manually
+                    try { window.prompt('Copy the phone number', phone); } catch(e){ showDonateStatus('Phone: ' + phone); }
+                });
+            }
+        })();
+
+        // Get Involved panel toggle + accessibility
+        (function(){
+            var giToggle = document.getElementById('get-involved-toggle');
+            var giPanel = document.getElementById('get-involved-panel');
+            if (!giToggle || !giPanel) return;
+
+            giToggle.addEventListener('click', function(e){
+                // Allow modifier clicks (open in new tab) to navigate
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+                e.preventDefault();
+                var expanded = this.getAttribute('aria-expanded') === 'true';
+                this.setAttribute('aria-expanded', String(!expanded));
+                giPanel.setAttribute('aria-hidden', String(expanded));
+            });
+
+            // Close when clicking outside
+            document.addEventListener('click', function(e){
+                if (!giPanel.contains(e.target) && !giToggle.contains(e.target)) {
+                    giPanel.setAttribute('aria-hidden','true');
+                    giToggle.setAttribute('aria-expanded','false');
+                }
+            });
+
+            // Close on Escape
+            document.addEventListener('keydown', function(e){
+                if (e.key === 'Escape') {
+                    giPanel.setAttribute('aria-hidden','true');
+                    giToggle.setAttribute('aria-expanded','false');
+                }
+            });
+        })();
+
+        // --- Site-wide client-side search (fetches pages and scans for query) ---
+        function createSearchResultsContainer(){
+            if (document.getElementById('search-results')) return;
+            var c = document.createElement('div');
+            c.id = 'search-results';
+            c.innerHTML = '<div class="srch-header"><h4>Search results</h4><button class="srch-close" aria-label="Close search results">✕</button></div><div id="srch-body"></div>';
+            document.body.appendChild(c);
+            c.querySelector('.srch-close').addEventListener('click', function(){ c.classList.remove('active'); });
+        }
+
+        function showSearchResultsEmpty(msg){
+            createSearchResultsContainer();
+            var c = document.getElementById('search-results');
+            var body = document.getElementById('srch-body');
+            body.innerHTML = '<div class="srch-noresults">' + (msg||'No results found.') + '</div>';
+            c.classList.add('active');
+        }
+
+        function siteWideSearch(query){
+            // If a prebuilt search index exists, use it (works from file://)
+            if (window.SEARCH_INDEX && Array.isArray(window.SEARCH_INDEX)){
+                var results = [];
+                var q = query.toLowerCase();
+                SEARCH_INDEX.forEach(function(item){
+                    var hay = (item.text||'') + ' ' + (item.title||'');
+                    if (hay.toLowerCase().indexOf(q) !== -1) {
+                        var idx = hay.toLowerCase().indexOf(q);
+                        var start = Math.max(0, idx - 80);
+                        var snippet = hay.substring(start, Math.min(hay.length, idx + 120)).replace(/\n+/g,' ');
+                        var re = new RegExp('(' + query.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')','ig');
+                        var highlighted = snippet.replace(re, '<mark>$1</mark>');
+                        results.push({page: item.page, title: item.title||item.page, snippet: highlighted});
+                    }
+                });
+                if (results.length === 0) { showSearchResultsEmpty('No results found for "' + query + '"'); return; }
+                var list = '<ul class="srch-list">';
+                results.forEach(function(r){ list += '<li class="srch-item"><a href="' + r.page + '?q=' + encodeURIComponent(query) + '">' + r.title + '</a><div class="srch-snippet">' + r.snippet + '</div></li>'; });
+                list += '</ul>';
+                document.getElementById('srch-body').innerHTML = list;
+                document.getElementById('search-results').classList.add('active');
+                return;
+            }
+            createSearchResultsContainer();
+            var pages = ['Dashboard.html','index.html','kidneydiseases.html','aboutus.html','getinvolved.html'];
+            var results = [];
+            var q = query.toLowerCase();
+            var body = document.getElementById('srch-body');
+            body.innerHTML = '<div class="srch-noresults">Searching…</div>';
+            Promise.all(pages.map(function(p){
+                return fetch(p).then(function(r){ return r.text(); }).then(function(t){
+                    try{
+                        var parser = new DOMParser();
+                        var doc = parser.parseFromString(t, 'text/html');
+                        var text = (doc.body && doc.body.innerText) ? doc.body.innerText : '';
+                        if (text.toLowerCase().indexOf(q) !== -1){
+                            var idx = text.toLowerCase().indexOf(q);
+                            var start = Math.max(0, idx - 80);
+                            var snippet = text.substring(start, Math.min(text.length, idx + 120)).replace(/\n+/g,' ');
+                            // highlight
+                            var re = new RegExp('(' + query.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')','ig');
+                            var highlighted = snippet.replace(re, '<mark>$1</mark>');
+                            var title = (doc.querySelector('h1') && doc.querySelector('h1').innerText) ? doc.querySelector('h1').innerText : (doc.title||p);
+                            results.push({page: p, title: title, snippet: highlighted});
+                        }
+                    }catch(e){ /* ignore */ }
+                }).catch(function(){ /* ignore fetch errors */ });
+            })).then(function(){
+                if (results.length === 0){
+                    showSearchResultsEmpty('No results found for "' + query + '"');
+                    return;
+                }
+                var list = '<ul class="srch-list">';
+                results.forEach(function(r){
+                    list += '<li class="srch-item"><a href="' + r.page + '?q=' + encodeURIComponent(query) + '">' + r.title + '</a><div class="srch-snippet">' + r.snippet + '</div></li>';
+                });
+                list += '</ul>';
+                body.innerHTML = list;
+                document.getElementById('search-results').classList.add('active');
+            });
+        }
+    </script>
+</body>
+</html>
